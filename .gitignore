@@ -3,4 +3,3 @@ data/
 __pycache__/
 .venv/
 demo/output/
-*.webm
