@@ -1,0 +1,246 @@
+[
+ {
+  "scenario": "practice1.json",
+  "baseline": {
+   "cost": {
+    "expedite": 0.0,
+    "holding": 1619.2,
+    "late_penalty": 59050.0,
+    "obsolete": 0,
+    "overtime": 0.0,
+    "waste": 0.0
+   },
+   "day": 26,
+   "kpi": {
+    "idle_minutes_lost": 0,
+    "late_days": 81,
+    "on_time": 21,
+    "on_time_pct": 32.8,
+    "open_orders": 23,
+    "orders_done": 41,
+    "orders_total": 64,
+    "shortage_events": 18,
+    "shortage_units": 2711
+   },
+   "scenario": "practice1",
+   "total_cost": 60669.2
+  },
+  "ours": {
+   "cost": {
+    "expedite": 6451.0,
+    "holding": 2767.25,
+    "late_penalty": 36000.0,
+    "obsolete": 0,
+    "overtime": 720.0,
+    "waste": 0.0
+   },
+   "day": 26,
+   "kpi": {
+    "idle_minutes_lost": 0,
+    "late_days": 95,
+    "on_time": 39,
+    "on_time_pct": 60.9,
+    "open_orders": 9,
+    "orders_done": 55,
+    "orders_total": 64,
+    "shortage_events": 0,
+    "shortage_units": 0
+   },
+   "scenario": "practice1",
+   "total_cost": 45938.25
+  },
+  "replan_ms": {
+   "mean": 622,
+   "p95": 2460,
+   "max": 3390
+  },
+  "dry_run_mismatch_days": 1,
+  "validation_errors": 0,
+  "approvals_raised": 8,
+  "messages": {
+   "total": 14,
+   "needs_review": 0,
+   "injection_flagged": 0,
+   "unknown_reference_drops": 0,
+   "source": [
+    "llm+rules"
+   ]
+  },
+  "llm": {
+   "provider": "openai",
+   "model": "gpt-6-luna",
+   "enabled": true,
+   "prompt_version": "extract_v2",
+   "circuit_open": false,
+   "calls": 4,
+   "cache_hits": 10,
+   "input_tokens": 10179,
+   "output_tokens": 906,
+   "failures": 0,
+   "validation_retries": 0
+  }
+ },
+ {
+  "scenario": "practice2.json",
+  "baseline": {
+   "cost": {
+    "expedite": 0.0,
+    "holding": 1059.82,
+    "late_penalty": 62250.0,
+    "obsolete": 0,
+    "overtime": 0.0,
+    "waste": 0.0
+   },
+   "day": 26,
+   "kpi": {
+    "idle_minutes_lost": 0,
+    "late_days": 37,
+    "on_time": 38,
+    "on_time_pct": 61.3,
+    "open_orders": 14,
+    "orders_done": 48,
+    "orders_total": 62,
+    "shortage_events": 2,
+    "shortage_units": 153
+   },
+   "scenario": "practice2",
+   "total_cost": 63309.82
+  },
+  "ours": {
+   "cost": {
+    "expedite": 25769.0,
+    "holding": 1943.16,
+    "late_penalty": 4300.0,
+    "obsolete": 0,
+    "overtime": 180.0,
+    "waste": 0.0
+   },
+   "day": 26,
+   "kpi": {
+    "idle_minutes_lost": 0,
+    "late_days": 13,
+    "on_time": 54,
+    "on_time_pct": 87.1,
+    "open_orders": 4,
+    "orders_done": 58,
+    "orders_total": 62,
+    "shortage_events": 0,
+    "shortage_units": 0
+   },
+   "scenario": "practice2",
+   "total_cost": 32192.16
+  },
+  "replan_ms": {
+   "mean": 224,
+   "p95": 279,
+   "max": 1382
+  },
+  "dry_run_mismatch_days": 1,
+  "validation_errors": 0,
+  "approvals_raised": 8,
+  "messages": {
+   "total": 19,
+   "needs_review": 0,
+   "injection_flagged": 0,
+   "unknown_reference_drops": 0,
+   "source": [
+    "llm+rules"
+   ]
+  },
+  "llm": {
+   "provider": "openai",
+   "model": "gpt-6-luna",
+   "enabled": true,
+   "prompt_version": "extract_v2",
+   "circuit_open": false,
+   "calls": 0,
+   "cache_hits": 19,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "failures": 0,
+   "validation_retries": 0
+  }
+ },
+ {
+  "scenario": "custom3.json",
+  "baseline": {
+   "cost": {
+    "expedite": 0.0,
+    "holding": 988.22,
+    "late_penalty": 54400.0,
+    "obsolete": 0.0,
+    "overtime": 0.0,
+    "waste": 0.0
+   },
+   "day": 26,
+   "kpi": {
+    "idle_minutes_lost": 0,
+    "late_days": 125,
+    "on_time": 33,
+    "on_time_pct": 53.2,
+    "open_orders": 9,
+    "orders_done": 53,
+    "orders_total": 63,
+    "shortage_events": 8,
+    "shortage_units": 1037
+   },
+   "scenario": "custom3",
+   "total_cost": 55388.22
+  },
+  "ours": {
+   "cost": {
+    "expedite": 18078.0,
+    "holding": 2292.63,
+    "late_penalty": 6300.0,
+    "obsolete": 0.0,
+    "overtime": 180.0,
+    "waste": 0.0
+   },
+   "day": 26,
+   "kpi": {
+    "idle_minutes_lost": 0,
+    "late_days": 32,
+    "on_time": 52,
+    "on_time_pct": 83.9,
+    "open_orders": 0,
+    "orders_done": 62,
+    "orders_total": 63,
+    "shortage_events": 8,
+    "shortage_units": 1642
+   },
+   "scenario": "custom3",
+   "total_cost": 26850.63
+  },
+  "replan_ms": {
+   "mean": 1269,
+   "p95": 3418,
+   "max": 4294
+  },
+  "dry_run_mismatch_days": 3,
+  "validation_errors": 0,
+  "approvals_raised": 20,
+  "messages": {
+   "total": 14,
+   "needs_review": 1,
+   "injection_flagged": 1,
+   "unknown_reference_drops": 0,
+   "source": [
+    "llm+rules",
+    "rules"
+   ]
+  },
+  "llm": {
+   "provider": "openai",
+   "model": "gpt-6-luna",
+   "enabled": true,
+   "prompt_version": "extract_v2",
+   "circuit_open": false,
+   "calls": 9,
+   "cache_hits": 4,
+   "input_tokens": 22788,
+   "output_tokens": 2137,
+   "failures": 0,
+   "validation_retries": 0
+  }
+ }
+]
